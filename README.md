@@ -132,10 +132,8 @@ Raw archives, processed datasets, temporary databases and notebook checkpoints a
 
 ### Step 1: Clone the repository
 
-```bash
-git clone https://github.com/jdomshak/cyclistic-bike-share-analysis.git
+git clone https://github.com/domshakbwotmang/cyclistic-bike-share-analysis.git
 cd cyclistic-bike-share-analysis
-```
 
 ### Step 2: Create the Conda environment
 
@@ -252,4 +250,4 @@ It is not an official analysis commissioned, approved or endorsed by Cyclistic, 
 ---
 
 **Author:** Domshak Bwotmang  
-**GitHub:** https://github.com/jdomshak/cyclistic-bike-share-analysis
+github.com/domshakbwotmang
