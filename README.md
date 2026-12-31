@@ -131,10 +131,10 @@ Raw archives, processed datasets, temporary databases and notebook checkpoints a
 - Access to the original Divvy historical trip data
 
 ### Step 1: Clone the repository
-
+```bash
 git clone https://github.com/domshakbwotmang/cyclistic-bike-share-analysis.git
 cd cyclistic-bike-share-analysis
-
+```
 ### Step 2: Create the Conda environment
 
 ```bash
